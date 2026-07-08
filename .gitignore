@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+backend/.env
+
+backend/data/uploads/
+backend/data/faiss/
+
+.streamlit/
+
+.idea/
+.vscode/
+
+.DS_Store
