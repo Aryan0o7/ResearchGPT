@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     DATABASE_PATH: Path = DATA_DIR / "researchgpt.db"
 
     OLLAMA_MODEL: str = "qwen3.5:0.8b"
-    GROQ_API_KEY:str = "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"
+    GROQ_API_KEY:str
     GROQ_MODEL:str="llama-3.1-8b-instant"
 
 settings = Settings()
