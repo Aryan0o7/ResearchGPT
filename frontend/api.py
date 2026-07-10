@@ -1,6 +1,11 @@
 import requests
 
-BASE_URL = "http://127.0.0.1:8000"
+import os
+
+BASE_URL = os.getenv(
+    "BACKEND_URL",
+    "researchgpt-production-b6f2.up.railway.app"
+)
 
 
 class API:
