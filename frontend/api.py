@@ -3,7 +3,7 @@ import os
 
 BASE_URL = os.getenv(
     "BACKEND_URL",
-    "researchgpt-production-b6f2.up.railway.app"
+    "https://researchgpt-production-b6f2.up.railway.app/"
 )
 
 
