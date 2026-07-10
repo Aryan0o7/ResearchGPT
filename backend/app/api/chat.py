@@ -8,8 +8,6 @@ router = APIRouter(
     prefix="/chat",
     tags=["Chat"]
 )
-
-
 @router.post(
     "/",
     response_model=ChatResponse
@@ -20,7 +18,6 @@ async def chat(request: ChatRequest):
         history = memory.load_history(
             request.thread_id
         )
-
         # Run LangGraph
         result = graph.invoke(
         {
@@ -31,7 +28,6 @@ async def chat(request: ChatRequest):
             "sources": []
         }
     )
-
         answer = result["answer"]
         sources = result["sources"]
 

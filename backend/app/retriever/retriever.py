@@ -1,11 +1,10 @@
-from app.vectorstore.vectorstore import VectorStore
-
+from app.vectorstore.instance import vectorstore
 
 class Retriever:
 
     def __init__(self):
 
-        self.vectorstore = VectorStore()
+        self.vectorstore = vectorstore
 
     def retrieve(
         self,
@@ -27,9 +26,6 @@ class Retriever:
                 doc.page_content
                 for doc in documents
             )
-            # print("="*80)
-            # print(context)
-            # print("="*80)
            
 
             sources = []
