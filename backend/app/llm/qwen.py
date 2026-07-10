@@ -67,18 +67,6 @@ Question
 
 {question}
 """
-        print("=" * 80)
-        print("QUESTION:")
-        print(question)
-
-        print("=" * 80)
-        print("CONTEXT:")
-        print(context)
-
-        print("=" * 80)
-        print("PROMPT:")
-        print(prompt)
-        print("=" * 80)
 
         response = self.client.chat.completions.create(
             model=self.model,
@@ -92,14 +80,6 @@ Question
         )
 
         answer = response.choices[0].message.content
-
-        print("=" * 80)
-        print("GROQ RAW RESPONSE")
-        print(response)
-        print("=" * 80)
-
-        print("ANSWER =", repr(answer))
-        print("=" * 80)
 
         return answer
     
