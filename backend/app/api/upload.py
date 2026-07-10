@@ -3,7 +3,7 @@ from fastapi import APIRouter, UploadFile, File, HTTPException
 from app.config.settings import settings
 from app.parser.pdf_parser import PDFParser
 from app.chunker.chunker import DocumentChunker
-from app.vectorstore.vectorstore import VectorStore
+from app.vectorstore.instance import vectorstore
 
 router = APIRouter(
     prefix="/upload",
@@ -41,7 +41,6 @@ async def upload_pdf(file: UploadFile = File(...)):
     chunks = chunker.split(documents)
 
     # Store in FAISS
-    vectorstore = VectorStore()
     vectorstore.add_documents(chunks)
 
     return {
