@@ -1,6 +1,5 @@
-# ResearchGPT 📚
-
-A RAG (Retrieval-Augmented Generation) powered AI research assistant that helps you ask questions about your PDF documents.
+# AryaAI 📚
+AryaAI is a modular personal AI assistant built with FastAPI, LangGraph, MCP, ChatGroq, and FAISS. It supports document research, tool calling, memory, and can be extended with custom MCP tools.
 
 ## Features
 

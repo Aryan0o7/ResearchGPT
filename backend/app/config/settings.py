@@ -5,7 +5,7 @@ from pydantic_settings import BaseSettings
 
 class Settings(BaseSettings):
 
-    PROJECT_NAME: str = "ResearchGPT API"
+    PROJECT_NAME: str = "AryaAI"
 
     VERSION: str = "1.0.0"
 
@@ -17,9 +17,9 @@ class Settings(BaseSettings):
 
     DATABASE_PATH: Path = DATA_DIR / "researchgpt.db"
 
-    OLLAMA_MODEL: str = "qwen3.5:0.8b"
-    GROQ_API_KEY:str
-    GROQ_MODEL:str="llama-3.1-8b-instant"
+    # OLLAMA_MODEL: str = "qwen3.5:0.8b"
+    GROQ_API_KEY: str = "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"
+    GROQ_MODEL: str = "llama-3.1-8b-instant"
 
 settings = Settings()
 
